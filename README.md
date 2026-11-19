@@ -117,9 +117,9 @@ https://a-nikolaev.github.io/curseofwar/
 
 ### Database readings
 
-- [ ] [How does a relational database work?](https://web.archive.org/web/20230307091314/http://coding-geek.com/how-databases-work/)
-- [ ] [CS186: Introduction to Database Systems](https://cs186berkeley.net/) and [lectures](https://archive.org/details/ucberkeley-webcast-PL-XXv-cvA_iBVK2QzAV-R7NMA1ZkaiR2y)
+- [x] [How does a relational database work?](https://web.archive.org/web/20230307091314/http://coding-geek.com/how-databases-work/)
 - [ ] [Architecture of a Database System](https://dsf.berkeley.edu/papers/fntdb07-architecture.pdf)
+- [ ] [CS186: Introduction to Database Systems](https://cs186berkeley.net/) and [lectures](https://archive.org/details/ucberkeley-webcast-PL-XXv-cvA_iBVK2QzAV-R7NMA1ZkaiR2y)
 - [ ] 💲[Database Internals](https://www.databass.dev/)
 - [ ] [Transaction Processing](https://archive.org/details/transactionproce0000gray/page/n5/mode/2up)
 - [ ] [Readings in Database Systems](http://www.redbook.io/)
