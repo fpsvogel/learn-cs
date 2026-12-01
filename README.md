@@ -220,6 +220,7 @@ https://a-nikolaev.github.io/curseofwar/
 
 - [ ] [Fundamentals of Software Architecture](https://www.oreilly.com/library/view/fundamentals-of-software/9781098175504)
 - [ ] [The Architecture of Open Source Applications](https://aosabook.org/)
+- [ ] [Data-Oriented Design](https://www.dataorienteddesign.com/dodbook/) and [the talk by Andrew Kelley](https://www.youtube.com/watch?v=IroPQ150F6c)
 
 ## Performance
 
