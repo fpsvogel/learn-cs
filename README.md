@@ -157,6 +157,7 @@ https://a-nikolaev.github.io/curseofwar/
 - [ ] [Stanford: SOE-YCSCS1 Compilers](https://online.stanford.edu/courses/soe-ycscs1-compilers)
 - [ ] [Structure and Interpretation of Computer Programs](https://sarabander.github.io/sicp/)
 - [ ] 💲[Crafting Interpreters](https://craftinginterpreters.com/)
+- [ ] 💲[Writing a C Compiler](https://nostarch.com/writing-c-compiler)
 - [ ] 💲[Build Your Own Compiler from Scratch](https://build-your-own.org/compiler/)
 - [ ] 💲[Writing a C Compiler](https://nostarch.com/writing-c-compiler)
 - [ ] 💲[Engineering a Compiler](https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0)
@@ -174,7 +175,7 @@ https://a-nikolaev.github.io/curseofwar/
 
 ### Textbooks / courses
 
-- [x] 💲[Data Structures and Algorithms in Java](https://www.amazon.com/Data-Structures-Algorithms-Java-2nd/dp/0672324539) along with [VisuAlgo](https://visualgo.net/en)
+- [x] 💲[Data Structures and Algorithms in Java](https://www.amazon.com/Data-Structures-Algorithms-Java-2nd/dp/0672324539) along with [VisuAlgo](https://visualgo.net/en) <!-- and https://www.redblobgames.com -->
 - [ ] [Algorithmic Thinking](https://nostarch.com/algorithmic-thinking-2nd-edition) (examples in C)
 - [ ] [CS61B: Data Structures](https://sp26.datastructur.es/)
 - [ ] [Codeintuition](https://www.codeintuition.io/)
