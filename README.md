@@ -238,7 +238,7 @@ https://a-nikolaev.github.io/curseofwar/
 
 ### C
 
-See my list [Learn C](https://github.com/fpsvogel/learn-c).
+See my list [Learn C](https://codeberg.org/fpsvogel/learn-c).
 
 ### Zig
 
