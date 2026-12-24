@@ -1,5 +1,5 @@
 <!-- omit in toc -->
-# Learn Computer Science
+# Learn computer science
 
 I'm second-career web developer (writing mostly Ruby) since 2022, meaning I didn't get a computer science degree. So this list is me catching up.
 
@@ -14,7 +14,6 @@ I'm second-career web developer (writing mostly Ruby) since 2022, meaning I didn
 - [Database internals](#database-internals)
   - [Database readings](#database-readings)
     - [PostgreSQL](#postgresql)
-  - [Database exercises](#database-exercises)
 - [Compilers](#compilers)
 - [Math / logic](#math--logic)
 - [Data structures and algorithms](#data-structures-and-algorithms)
@@ -31,11 +30,9 @@ I'm second-career web developer (writing mostly Ruby) since 2022, meaning I didn
 ## Networking / the Web
 
 - **HTTP:**
-  - [x] 💲[Noah Gibbs - Rebuilding HTTP](https://noahgibbs.gumroad.com/l/rebuilding_http).
   - [ ] [http2 explained](https://daniel.haxx.se/http2/)
   - [ ] [HTTP/3 explained](https://http3-explained.haxx.se/)
   - [ ] 💲[HTTP/2 in Action](https://www.manning.com/books/http2-in-action)
-  - [ ] 💲[Build Your Own Web Server From Scratch In Node.JS](https://leanpub.com/byo_web_server/) <!-- Related: [Ruby HTTP server from the ground up](https://www.dmitry-ishkov.com/2021/07/ruby-http-server-from-ground-up.html), [Building a simple websockets server from scratch in Ruby](https://www.honeybadger.io/blog/building-a-simple-websockets-server-from-scratch-in-ruby/), [Build Your Own Web Server](https://codingchallenges.fyi/challenges/challenge-webserver/), [How to Build a Web App with and without Rails Libraries](https://shopify.engineering/building-web-app-ruby-rails), [a Reddit discussion with helpful comments](https://www.reddit.com/r/ruby/comments/vfc02l/newb_here_have_you_written_your_own_web_server) -->
 - **Networking:**
   - [ ] [High Performance Browser Networking](https://hpbn.co/)
   - [ ] [Computer Networking : Principles,Protocols and Practice](https://www.computer-networking.info/)
@@ -135,20 +132,6 @@ https://a-nikolaev.github.io/curseofwar/
 - [ ] 💲[The Art of PostgreSQL](https://theartofpostgresql.com/)
 - [ ] 💲[PostgreSQL Query Optimization: The Ultimate Guide to Building Efficient Queries](https://link.springer.com/book/10.1007/978-1-4842-6885-8)
 
-### Database exercises
-
-- [ ] 💲[Build a Database Server](https://technicaldeft.com/build-a-database-server)
-- [ ] 💲[Build Your Own Database From Scratch in Go](https://leanpub.com/build_your_own_database_from_scratch/)
-- [ ] [Build Your Own Redis with C/C++](https://build-your-own.org/redis/)
-- [ ] [Build Redis from scratch](https://www.build-redis-from-scratch.dev) <!-- https://logowik.com/content/uploads/images/redis.jpg -->
-<!-- Related: [Build Your Own Redis Server](https://codingchallenges.fyi/challenges/challenge-redis/), [Build Your Own Redis CLI Tool](https://codingchallenges.fyi/challenges/challenge-redis-cli/), [Build Your Own Fast, Persistent KV Store](https://dineshgowda.com/posts/build-your-own-persistent-kv-store/), [Build Your Own Redis (incomplete)](https://rohitpaulk.com/articles/redis-0), [Rebuilding Redis in Ruby (incomplete)](https://redis.pjam.me/) -->
-<!-- References for "build your own Sidekiq":
-- [How Sidekiq Works](https://www.mikeperham.com/how-sidekiq-works/)
-- Redis-backed: [Resque](https://github.com/resque/resque), [Workerholic](https://github.com/workerholic/workerholic)
-- DB-backed: [SolidQueue](https://github.com/rails/solid_queue), [GoodJob](https://github.com/bensheldon/good_job), [DelayedJob](https://github.com/collectiveidea/delayed_job) (or [Delayed](https://github.com/betterment/delayed)), [Que](https://github.com/que-rb/que), [RocketJob](https://github.com/reidmorrison/rocketjob)
-- other: [Sucker Punch](https://github.com/brandonhilkert/sucker_punch) is built on [Concurrent Ruby](https://github.com/ruby-concurrency/concurrent-ruby)
--->
-
 ## Compilers
 
 - [ ] [Destroy All Software - A Compiler from Scratch](https://www.destroyallsoftware.com/screencasts/catalog/a-compiler-from-scratch)
@@ -188,16 +171,6 @@ https://a-nikolaev.github.io/curseofwar/
   - [ ] Maybe this instead: 💲[Algorithms](https://algs4.cs.princeton.edu/home/) or [the C version](https://www.goodreads.com/book/show/27862.Algorithms_in_C_Parts_1_4) ([2nd edition](https://theswissbay.ch/pdf/Gentoomen%20Library/Algorithms/Algorithms%20in%20C.pdf) is longer)
   - [ ] Or: 💲[Introduction to Algorithms](http://mitpress.mit.edu/9780262046305/introduction-to-algorithms/)
   - [ ] Orrr: 💲[Algorithms Illuminated](https://www.algorithmsilluminated.org/)
-- [ ] Competitive programming resources: [1](https://www.reddit.com/r/csMajors/comments/z4qjzx/a_guide_to_competitive_programming/), [2](https://www.reddit.com/r/Btechtards/comments/1dv6ttx/competitive_programming_resources_that_i_found/), [2.1](https://www.reddit.com/r/Btechtards/comments/1dwnioy/competitive_programming_resources_and_advice_part/)
-  - [Codeforces](https://codeforces.com)
-  - [DMOJ](https://dmoj.ca)
-  - [POJ](http://poj.org)
-  - [SPOJ](https://spoj.com)
-  - [UVa](https://onlinejudge.org)
-  - [Kattis](https://open.kattis.com/)
-  - [AtCoder](https://atcoder.jp/contests/archive?category=0&keyword=beginner+contest) starting with beginner contest 042 (earlier ones are in Japanese)
-  - [CSES](https://cses.fi/problemset/)
-  - [USACO Guide](https://usaco.guide/dashboard) and [resources](https://usaco.guide/general/resources-cp)
 
 ### Interview guides
 
