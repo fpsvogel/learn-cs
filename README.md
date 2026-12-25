@@ -22,10 +22,6 @@ I'm second-career web developer (writing mostly Ruby) since 2022, meaning I didn
   - [LeetCode](#leetcode)
 - [Software architecture](#software-architecture)
 - [Performance](#performance)
-- [Low-level programming](#low-level-programming)
-  - [C](#c)
-  - [Zig](#zig)
-  - [Implement a Forth](#implement-a-forth)
 
 ## Networking / the Web
 
@@ -206,33 +202,3 @@ https://a-nikolaev.github.io/curseofwar/
 
 - [ ] [Mature Optimization Handbook](https://carlos.bueno.org/optimization/)
 - [ ] 💲[Systems Performance](https://www.brendangregg.com/systems-performance-2nd-edition-book.html)
-
-## Low-level programming
-
-### C
-
-See my list [Learn C](https://codeberg.org/fpsvogel/learn-c).
-
-### Zig
-
-- [x] [Ziglings](https://codeberg.org/ziglings/exercises#ziglings)
-- [ ] [Zen of Zig](https://zenofzig.com/)
-- [ ] [zig.guide](https://zig.guide)
-- [x] [Learning Zig](https://www.openmymind.net/learning_zig/)
-- [ ] [Introduction to Zig: a project-based book](https://pedropark99.github.io/zig-book)
-- [ ] [Zig Cookbook](https://github.com/zigcc/zig-cookbook)
-- [ ] 💲[Systems Programming with Zig](https://www.manning.com/books/systems-programming-with-zig)
-- [ ] [Working with Strings in Zig](https://pmbanugo.me/blog/zig-working-with-strings)
-- [ ] [Karl Seguin's blog](https://www.openmymind.net/)
-- [ ] Look into other "better C" languages besides Zig: [Odin](https://odin-lang.org/), [Beef](https://www.beeflang.org/), [V](https://vlang.io/), [Jai](https://github.com/Jai-Community/Jai-Community-Library/wiki), [C3](https://c3-lang.org/), [MiniLang](https://github.com/NICUP14/MiniLang), and [others](https://github.com/robertmuth/awesome-low-level-programming-languages) (minus the C++ replacements like Rust, which are too complex for my purposes)
-
-### Implement a Forth
-
-- [ ] [Starting FORTH](https://www.forth.com/starting-forth/) or [Easy Forth](https://skilldrick.github.io/easyforth/)
-- [ ] [Thinking Forth](https://thinking-forth.sourceforge.net/)
-- [ ] [Implementing a Forth](https://ratfactor.com/forth/implementing)
-- [ ] Minimal FORTH interpreters: [1](https://news.ycombinator.com/item?id=44193519), [2](https://www.reddit.com/r/Forth/comments/229sl5/comment/cgt6i5p/)
-- [ ] [Fitting a Forth in 512 bytes](https://compilercrim.es/bootstrap/miniforth/)
-- [ ] [Design Decisions in the Forth Kernel](https://www.bradrodriguez.com/papers/moving1.htm)
-- [ ] [Threaded Interpretive Languages: Their Design and Implementation](https://archive.org/details/R.G.LoeligerThreadedInterpretiveLanguagesTheirDesignAndImplementationByteBooks1981)
-- [ ] [Factor](https://factorcode.org/) if I want to explore a "high-level FORTH"
